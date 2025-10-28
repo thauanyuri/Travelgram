@@ -1,9 +1,9 @@
-header{
+header {
   padding-block: 32px;
   font: var(--text-md);
 }
 
-header .container{
+header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -14,8 +14,15 @@ header .container{
   gap: 32px;
 }
 
-#profile > div{
+#profile > div {
   max-width: 384px;
+}
+
+#profile img {
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 #profile h1 {
